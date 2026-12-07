@@ -1,0 +1,6 @@
+{
+  "name": "Laboratorio de Impactos",
+  "description": "Videojuego interactivo de simulación física de accidentes y pruebas de impacto con maniquíes articulados en autos, aviones, bicicletas, escaleras, atropellos y andamios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
